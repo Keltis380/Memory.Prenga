@@ -1,0 +1,116 @@
+body {
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    background: linear-gradient(to bottom, #87CEEB, #98FB98);
+}
+
+/* Ho creato la sezione per scegliere il tema, l’ho centrata e le ho dato uno sfondo bianco semi-trasparente con padding e bordi arrotondati */
+#scelta-tema {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Ho sistemato il titolo h1 mettendo un margine sotto e un colore grigio scuro per farlo più leggibile */
+#scelta-tema h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+#scelta-tema button {
+    margin: 10px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #FF6347;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Quando passo il mouse sui bottoni ho cambiato il colore per far capire che sono cliccabili */
+#scelta-tema button:hover {
+    background-color: #FF4500;
+}
+
+/* La sezione del gioco l’ho centrata e le ho dato uno sfondo bianco semi-trasparente con ombra per farla risaltare */
+#gioco {
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.8);
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Ho creato la griglia 4x4 per le carte, con spazi tra le celle e centrata nella pagina */
+#griglia {
+    display: grid;
+    grid-template-columns: repeat(4, 70px);
+    grid-template-rows: repeat(4, 70px);
+    gap: 5px;
+    justify-content: center;
+    margin: 20px auto;
+}
+
+/* Ogni carta è quadrata, gialla con bordo arancione, testo centrato e cliccabile */
+.carta {
+    width: 70px;
+    height: 70px;
+    background-color: #FFD700;
+    border: 2px solid #FFA500;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    border-radius: 5px;
+    font-weight: bold;
+    color: #333;
+}
+
+/* Quando passo il mouse sulle carte cambio il colore per far capire che si possono cliccare */
+.carta:hover {
+    background-color: #FFED4E;
+}
+
+/* Ho creato una classe per nascondere gli elementi quando non devono essere visibili */
+.nascosto {
+    display: none;
+}
+
+/* Le immagini nelle carte le faccio adattare perfettamente allo spazio disponibile */
+.immagine-carta {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Il bottone di rinizio l’ho fatto rosso con testo bianco, bordi arrotondati e con il cursor pointer */
+#rinizio {
+    margin-top: 20px;
+    padding: 10px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    background-color: #DC143C;
+    color: white;
+    border: none;
+    border-radius: 5px;
+}
+
+/* Quando passo il mouse sul bottone rinizio cambio il colore per far capire che è cliccabile */
+#rinizio:hover {
+    background-color: #B22222;
+}
+
+/* Stile per il messaggio di vittoria */
+#messaggio {
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    color: #333;
+}

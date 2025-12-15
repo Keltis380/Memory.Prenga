@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gioco del Memory</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="scelta-tema">
+        <h1>Scegli il tema per il Memory</h1>
+        <button onclick="selezionaTema('calcio')">Calcio</button>
+        <button onclick="selezionaTema('montagna')">Montagna Mare e Pianura</button>
+        <button onclick="selezionaTema('macchine')">Macchine</button>
+        <button onclick="selezionaTema('personaggi')">Personaggi Famosi</button>
+        <button onclick="selezionaTema('random')">Figure Random</button>
+    </div>
+    <!-- Questa sezione è il gioco vero e proprio, inizialmente nascosta -->
+    <div id="gioco" class="nascosto">
+        <!-- Qui vanno i quadratini delle carte -->
+        <div id="griglia"></div>
+        <div id="messaggio"></div>
+        <button id="rinizio" onclick="inizializzaGioco()">Rinizio</button>
+    </div>
+    <script src="Script/script.js"></script>
+</body>
+</html>
